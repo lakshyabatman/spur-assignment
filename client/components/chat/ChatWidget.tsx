@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { Loader2, MessageCircle, Send, X } from "lucide-react";
-import { ChatMessage, useChatSession } from "./useChatSession";
+import { useChatSession } from "./useChatSession";
 import MessageBubble from "../message/MessageBubble";
 
 type ChatWidgetProps = {
